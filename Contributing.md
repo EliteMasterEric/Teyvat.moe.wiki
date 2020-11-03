@@ -14,6 +14,8 @@ To contribute create sets of markers or routes to use on the map, complete the f
 
 Once your contribution is submitted, a moderator will review it and potentially add it to the main map.
 
+Use [this example](https://github.com/GenshinMap/genshinmap.github.io/issues/24) for what your final contribution should look like.
+
 ## Code or Style Contribution
 
 This project is in development, and any contributions are greatly appreciated. Note that this project, and any code or assets you contribute to it, are subject to the copyleft GNU GPL v3 license.
