@@ -8,8 +8,9 @@ To contribute create sets of markers or routes to use on the map, complete the f
 * Navigate to the Options tab.
 * Click the switch labelled "Enable Editor Mode." This will hide the existing markers, and enable the editor controls and the Elements tab.
 * Complete a map or route. The Editor mode interface provides a simple means to plot individual markers, as well as directed routes, onto the map. 
-* Submit the route by clicking the "Submit Route" button at the bottom of the Elements tab. This will redirect you to create a new issue on this GitHub repository, which contains the relevant JSON data needed to create the route.
-* If your route includes images for the popups, upload those by dragging to the Issues dialog.
+* Submit the route by clicking the "Submit Route" button at the bottom of the Elements tab.
+* Specify a title for your new route and click Confirm. This will redirect you to create a new issue on this GitHub repository, which contains the relevant data needed to create the route.
+* If your route includes images for the popups, upload those by dragging to the Issues dialog, or create a ZIP file containing the images and drag that.
 * Click "Submit Issue". You may need to create a GitHub account to do this; this is simple, fast, and free.
 
 Once your contribution is submitted, a moderator will review it and potentially add it to the main map.
