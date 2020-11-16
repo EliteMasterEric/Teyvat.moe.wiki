@@ -13,8 +13,5 @@ If you are looking to help, your role is simple.
   * Check for outdated chest location images. May images appear to use an old closed beta chest model whose rarity cannot be determined.
   * Write a title and description if the chest merits more information on how to obtain it. Is it locked behind a puzzle? Is it hard to reach, or located behind a breakable wall?
 * If there are any chests for which you wish to contribute an image to, correct the rarity on, or provide a description to obtain, note these down along with an ID and [create a new issue](https://github.com/GenshinMap/genshinmap.github.io/issues/new?assignees=&labels=&template=chest-change.md&title=%5BCHEST%5D+Chest+Change) on this repository describing your changes.
-* Feel free to cross-reference with other maps and sources when making comparisons. Here are some useful ones:
-  * [AppSample](https://genshin-impact-map.appsample.com/#/)
-  * [MapGenie](https://mapgenie.io/genshin-impact/maps/teyvat)
-  * [Mattjestic Gaming, All 1558+ Chests](https://www.youtube.com/watch?v=IPUuwJ2cTg4)
+* Feel free to cross-reference with other maps and sources when making comparisons. [Here are some useful ones](https://github.com/GenshinMap/genshinmap.github.io/wiki/Mapping-Resources).
 * If there is a chest missing on the map, head to [the Contribution guide](https://github.com/GenshinMap/genshinmap.github.io/wiki/Contributing) to learn about how to contribute new markers.
