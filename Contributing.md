@@ -4,6 +4,7 @@ We need your help to ensure GenshinMap is information-complete, accessible to pl
 
 To contribute create sets of markers or routes to use on the map, complete the following steps:
 
+* Check the [Mapping issue label](https://github.com/GenshinMap/genshinmap.github.io/labels/mapping) to see what types of features or routes need help.
 * Head to [GenshinMap](https://genshinmap.github.io/).
 * Navigate to the Options tab.
 * Click the switch labelled "Enable Editor Mode." This will hide the existing markers, and enable the editor controls and the Elements tab.
