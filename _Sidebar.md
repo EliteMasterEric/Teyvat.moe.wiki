@@ -2,6 +2,7 @@
 - [[Troubleshooting]]
 - [[Frequently Asked Questions]]
 - [[Importing Data from Other Sites]]
+
 **Helping GenshinMap**
 - [[Contributing]]
 - [[Requesting Help for Chests]]
