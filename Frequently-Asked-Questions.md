@@ -8,10 +8,10 @@ This page will list all frequently asked questions by users.
 
 ## Data Loss, Data Transfer, and Importing Old Data
 
-* [How do I transfer my data to another computer or browser?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions/_edit#how-do-i-transfer-my-data-to-another-computer-or-browser)
-* [How do I transfer my data from the old version of GenshinMap?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions/_edit#how-do-i-transfer-my-data-from-the-old-version-of-genshinmap)
-* [I've previously used Yuanshen.site, can I import my data from there?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions/_edit#ive-previously-used-yuanshensite-can-i-import-my-data-from-there)
-* [I've previously used AppSample/MapGenie/etc, can I import my data from there?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions/_edit#ive-previously-used-appsamplemapgenieetc-can-i-import-my-data-from-there)
+* [How do I transfer my data to another computer or browser?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions#how-do-i-transfer-my-data-to-another-computer-or-browser)
+* [How do I transfer my data from the old version of GenshinMap?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions#how-do-i-transfer-my-data-from-the-old-version-of-genshinmap)
+* [I've previously used Yuanshen.site, can I import my data from there?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions#ive-previously-used-yuanshensite-can-i-import-my-data-from-there)
+* [I've previously used AppSample/MapGenie/etc, can I import my data from there?](https://github.com/GenshinMap/genshinmap.github.io/wiki/Frequently-Asked-Questions#ive-previously-used-appsamplemapgenieetc-can-i-import-my-data-from-there)
 
 <br>
 
