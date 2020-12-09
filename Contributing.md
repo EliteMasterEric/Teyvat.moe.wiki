@@ -23,9 +23,9 @@ Use [this example](https://github.com/GenshinMap/genshinmap.github.io/issues/24)
 Contributing to localization for the general interface has been made easy with the help of [a POEditor project](https://poeditor.com/projects/view?id=394831).
 
 1. [Join the project](https://poeditor.com/join/project?hash=VNGpBHcrB0).
-2. Choose the language you want to contribute to.
-3. You will see a list of keys on the left side. You can compare with the English version for context. Look for any keys which are blank, untranslated, or poorly translated.
-4. Improve the translations! Your work is automatically saved.
+2. Choose the language(s) you want to contribute to. If you are capable of assisting with translating to a language that is not listed, we encourage you to press the "Suggest a new language" button at the bottom.
+3. Once you sign up, select your target language. You will see a list of entries on the left side in English. Look for any values on the right side which are blank, untranslated, or poorly translated.
+4. Improve the translations by clicking and typing in the boxes. Your work is automatically saved as you complete entries.
 5. Pat yourself on the back for being an awesome person who helps out with community projects.
 
 ## How to Localize Features or Routes, including Popups
